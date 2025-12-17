@@ -1,0 +1,18 @@
+# configs/unet2d.yaml
+use_master_csv: true
+master_csv: data/interim/xlsx_split_manifest.csv
+train_split_name: train
+val_split_name: validate
+
+out_dir: data/processed/unet2d
+epochs: 30
+batch_size: 8
+base_channels: 32
+optimizer: adamw
+lr: 1e-3
+loss: dice_bce
+val_threshold: 0.5
+
+device: auto
+num_workers: 4
+seed: 1337

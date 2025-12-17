@@ -1,0 +1,10 @@
+# Edit these paths for your machine
+datasets:
+  brats: "./data/raw/brats"     # e.g., /Users/you/data/brats
+  kaggle: "./data/raw/kaggle"   # e.g., /Users/you/data/kaggle_brain_tumor_mri (Not used)
+outputs:
+  processed: "./data/processed"
+  interim: "./data/interim"
+  figures: "./reports/figures"
+tools:
+  dcm2niix_cmd: "dcm2niix"      # set absolute path if needed
